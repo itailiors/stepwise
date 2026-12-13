@@ -14,12 +14,12 @@
 
 ## Done
 - 2026-11-27: canonical link, sitemap.xml and `<noscript>` intro (h1 + text) added; PR from `seo/canonical-sitemap-noscript`.
+- 2026-12-13: intro moved from `<noscript>` into `#root`, so it is in the page for crawlers with or without JS (React replaces it on mount).
 
 ## Open fixes (ranked)
-1. The game is a React SPA with an empty `#root`: crawlers that don't run JS see only the noscript text. Consider a short static intro rendered in the page.
-2. Link to the game from portfolio-hub and the Reharm Lab site (inbound links).
-3. Competitor and keyword research.
-4. Search Console: verify `https://itailiors.github.io/stepwise/` and submit sitemap.xml (Itai).
+1. Link to the game from portfolio-hub and the Reharm Lab site (inbound links).
+2. Competitor and keyword research.
+3. Search Console: verify `https://itailiors.github.io/stepwise/` and submit sitemap.xml (Itai).
 
 ## Metrics (monthly)
 | Month | Impressions | Clicks | Visits |

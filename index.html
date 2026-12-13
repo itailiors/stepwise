@@ -34,11 +34,11 @@
     </script>
   </head>
   <body>
-    <noscript>
+    <div id="root">
+      <!-- Static intro for crawlers and no-JS visitors; React replaces it on mount. -->
       <h1>STEPWISE — Daily Voice-Leading Puzzle</h1>
       <p>Each day you get a Start chord and a Target chord. Slide one voice at a time so every step is a real chord, and reach the Target in as few moves as Par. STEPWISE is a free daily music-theory puzzle that runs in your browser and needs JavaScript to play.</p>
-    </noscript>
-    <div id="root"></div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
